@@ -1,0 +1,1434 @@
+ Sector : Delcora Sector
+ -------
+
+
+Alien Races
+***********
+
+   Id SysId   Appearance    TL  Government
+--------------------------------------------------------
+    0    22  Arachnid       8   Theocracy
+    1    84  Humanoid       8   Dictatorship
+    2    89  Humanoid       8   Dictatorship
+    3   111  Totally alien  8   Monarchy
+    4   130  Humanoid       9   Bureaucracy
+    5   145  Animal         9   Imperialism
+    6   207  Reptilian      8   Gerontocracy
+    7   209  Totally alien  8   Dictatorship
+    8   227  Crustacean     8   Republic
+    9   249  Totally alien  8   Balkanization
+   10   280  Totally alien  8   Monarchy
+   11   298  Totally alien  4   Tribalism
+   12   345  Totally alien  8   Dictatorship
+   13   349  Insectoid      9   Theocracy
+   14   414  Humanoid       9   Imperialism
+   15   421  Reptilian      8   Technocracy
+   16   427  Totally alien  1   Monarchy
+   17   501  Humanoid       2   Anarchy
+   18   505  Totally alien  5   Dictatorship
+   19   519  Humanoid       2   Monarchy
+   20   532  Totally alien  2   Tribalism
+   21   539  Totally alien  1   Tribalism
+   22   559  Arachnid       2   Anarchy
+   23   575  Humanoid       5   Republic
+   24   583  Totally alien  5   Theocracy
+   25   584  Mineral        2   Balkanization
+   26   653  Mineral        8   Republic
+   27   693  Totally alien  2   Community
+   28   701  Humanoid       2   Democracy
+   29   719  Serpentile     4   Balkanization
+   30   741  Totally alien  9   Dictatorship
+   31   769  Totally alien  9   Bureaucracy
+   32   786  Animal         2   Anarchy
+   33   790  Animal         9   Republic
+   34   891  Reptilian      2   Theocracy
+   35   900  Reptilian      1   Balkanization
+   36   906  Reptilian      9   Imperialism
+   37   908  Totally alien  2   Balkanization
+   38   920  Reptilian      5   Monarchy
+   39   964  Insectoid      8   Imperialism
+   40  1004  Totally alien  2   Theocracy
+   41  1054  Animal         5   Bureaucracy
+   42  1111  Totally alien  8   Corporation
+   43  1114  Totally alien  8   Theocracy
+   44  1117  Totally alien  4   Tribalism
+   45  1126  Insectoid      2   Monarchy
+   46  1134  Reptilian     10   Republic
+   47  1142  Totally alien  9   Republic
+   48  1180  Rodent         9   Dictatorship
+   49  1200  Mineral        2   Tribalism
+   50  1242  Humanoid       5   Theocracy
+   51  1289  Totally alien  8   Republic
+   52  1295  Totally alien  1   Anarchy
+   53  1300  Insectoid      8   Bureaucracy
+   54  1329  Totally alien  5   Imperialism
+   55  1365  Totally alien  2   Tribalism
+   56  1374  Porcine        9   Theocracy
+   57  1398  Totally alien  9   Oligarchy
+   58  1407  Animal         1   Community
+   59  1574  Feline         5   Technocracy
+   60  1574  Totally alien  6   Bureaucracy
+   61  1596  Insectoid      8   Imperialism
+   62  1664  Totally alien  9   Technocracy
+   63  1674  Humanoid       4   Tribalism
+   64  1695  Porcine        8   Bureaucracy
+   65  1715  Avian          1   Theocracy
+   66  1770  Crustacean     5   Dictatorship
+   67  1770  Totally alien  1   Monarchy
+   68  1810  Ursoid         5   Bureaucracy
+   69  1811  Totally alien  9   Imperialism
+   70  1847  Animal         8   Corporation
+   71  1976  Humanoid       9   Syndicate
+   72  1992  Avian          8   Technocracy
+   73  2045  Insectoid      2   Tribalism
+   74  2048  Insectoid      2   Balkanization
+   75  2106  Totally alien  8   Theocracy
+   76  2123  Totally alien  2   Anarchy
+   77  2128  Totally alien  9   Imperialism
+   78  2177  Totally alien  9   Gerontocracy
+   79  2196  Humanoid       8   Monarchy
+   80  2226  Crustacean     6   Balkanization
+   81  2259  Picthinine     2   Anarchy
+   82  2282  Ursoid         1   Anarchy
+   83  2295  Porcine        9   Theocracy
+   84  2308  Reptilian      2   Democracy
+   85  2315  Humanoid       9   Monarchy
+   86  2321  Totally alien  9   Technocracy
+   87  2322  Totally alien  5   Monarchy
+   88  2334  Humanoid       9   Bureaucracy
+   89  2336  Humanoid       8   Balkanization
+   90  2353  Totally alien  9   Matriarchy
+   91  2370  Humanoid       9   Monarchy
+   92  2378  Totally alien  2   Balkanization
+   93  2381  Humanoid       2   Democracy
+   94  2423  Reptilian      9   Theocracy
+   95  2444  Animal         8   Theocracy
+   96  2627  Mineral        9   Imperialism
+   97  2636  Humanoid       5   Balkanization
+   98  2638  Totally alien  9   Theocracy
+   99  2714  Reptilian      9   Corporation
+  100  2720  Picthinine     9   Bureaucracy
+  101  2723  Humanoid       9   Bureaucracy
+  102  2759  Humanoid       8   Bureaucracy
+  103  2763  Totally alien  2   Tribalism
+  104  2801  Totally alien  2   Theocracy
+  105  2807  Rodent         9   Corporation
+  106  2824  Totally alien  2   Anarchy
+  107  2838  Totally alien  2   Tribalism
+  108  2891  Reptilian      1   Theocracy
+  109  2933  Humanoid       8   Dictatorship
+  110  2936  Humanoid       8   Dictatorship
+  111  2984  Humanoid       5   Gerontocracy
+  112  2988  Crustacean     8   Corporation
+  113  3031  Totally alien  9   Imperialism
+  114  3054  Canine         8   Corporation
+  115  3057  Totally alien  5   Technocracy
+  116  3069  Insectoid      8   Dictatorship
+  117  3080  Reptilian      9   Dictatorship
+  118  3098  Humanoid       9   Imperialism
+  119  3101  Humanoid       9   Gerontocracy
+  120  3182  Humanoid       9   Syndicate
+  121  3185  Totally alien  9   Dictatorship
+  122  3195  Totally alien  5   Imperialism
+  123  3195  Totally alien  9   Bureaucracy
+  124  3233  Insectoid      1   Monarchy
+  125  3258  Insectoid      8   Bureaucracy
+  126  3311  Amphibian      7   Bureaucracy
+  127  3343  Arachnid       8   Balkanization
+  128  3350  Insectoid      9   Dictatorship
+  129  3355  Totally alien  5   Bureaucracy
+  130  3356  Humanoid       8   Dictatorship
+  131  3365  Totally alien  9   Theocracy
+  132  3378  Totally alien  5   Stochastic
+  133  3380  Humanoid       2   Tribalism
+  134  3399  Insectoid      5   Theocracy
+  135  3415  Centauroid     8   Theocracy
+  136  3459  Totally alien  2   Monarchy
+  137  3481  Humanoid       9   Imperialism
+  138  3489  Totally alien  8   Theocracy
+  139  3490  Totally alien  1   Balkanization
+  140  3513  Insectoid      9   Balkanization
+  141  3554  Totally alien  5   Theocracy
+  142  3601  Totally alien  2   Tribalism
+  143  3628  Totally alien  8   Theocracy
+  144  3647  Totally alien  2   Theocracy
+  145  3673  Totally alien  5   Balkanization
+  146  3722  Crustacean     2   Anarchy
+  147  3734  Reptilian      9   Matriarchy
+  148  3805  Amoebic        2   Democracy
+  149  3805  Totally alien  5   Dictatorship
+  150  3813  Reptilian      1   Monarchy
+  151  3837  Mineral        5   Democracy
+  152  3847  Humanoid       5   Theocracy
+  153  3863  Humanoid       8   Theocracy
+  154  3884  Reptilian      9   Theocracy
+  155  3888  Reptilian      5   Monarchy
+  156  3901  Totally alien  2   Democracy
+  157  3903  Reptilian      9   Balkanization
+  158  4011  Mineral        9   Aristocracy
+  159  4022  Totally alien  2   Community
+  160  4035  Totally alien  5   Technocracy
+  161  4037  Mineral        5   Balkanization
+  162  4066  Totally alien  9   Theocracy
+  163  4073  Totally alien  9   Imperialism
+  164  4134  Totally alien  1   Democracy
+  165  4136  Animal         9   Oligarchy
+  166  4155  Mineral        5   Dictatorship
+  167  4159  Totally alien  9   Dictatorship
+  168  4203  Totally alien  9   Bureaucracy
+  169  4289  Totally alien  2   Anarchy
+  170  4295  Totally alien  2   Monarchy
+  171  4323  Reptilian      9   Bureaucracy
+  172  4356  Mineral        1   Balkanization
+  173  4392  Totally alien  2   Monarchy
+  174  4473  Crustacean     9   Republic
+  175  4485  Humanoid       8   Dictatorship
+  176  4530  Humanoid       8   Oligarchy
+  177  4597  Totally alien  9   Matriarchy
+  178  4599  Insectoid      8   Balkanization
+  179  4631  Totally alien  2   Democracy
+  180  4658  Mineral        9   Imperialism
+  181  4705  Totally alien  2   Theocracy
+  182  4712  Totally alien  9   Technocracy
+  183  4713  Serpentile     9   Theocracy
+  184  4727  Humanoid       2   Monarchy
+  185  4745  Canine         9   Bureaucracy
+  186  4764  Animal         1   Community
+  187  4782  Picthinine     5   Republic
+  188  4821  Reptilian      9   Republic
+  189  4833  Humanoid       2   Tribalism
+  190  4845  Humanoid       5   Imperialism
+  191  4887  Reptilian      9   Oligarchy
+  192  4980  Porcine        8   Dictatorship
+  193  4981  Rodent         1   Anarchy
+  194  5052  Crustacean     9   Imperialism
+  195  5059  Humanoid       9   Bureaucracy
+  196  5142  Totally alien  9   Monarchy
+  197  5146  Totally alien  9   Balkanization
+  198  5158  Totally alien  9   Technocracy
+  199  5168  Mechanoid      6   Bureaucracy
+  200  5190  Humanoid       5   Technocracy
+  201  5191  Amphibian      9   Corporation
+  202  5197  Porcine        1   Balkanization
+  203  5229  Humanoid       1   Balkanization
+  204  5291  Arachnid       9   Monarchy
+  205  5297  Mineral        9   Dictatorship
+  206  5304  Totally alien  1   Theocracy
+  207  5309  Humanoid       9   Dictatorship
+  208  5329  Totally alien  5   Anarchy
+  209  5373  Amphibian      9   Bureaucracy
+  210  5472  Insectoid      5   Bureaucracy
+  211  5523  Mechanoid      8   Monarchy
+  212  5532  Crustacean     5   Meritocracy
+  213  5558  Animal         9   Bureaucracy
+  214  5606  Reptilian      2   Democracy
+  215  5649  Totally alien  8   Theocracy
+  216  5660  Totally alien  8   Monarchy
+  217  5702  Totally alien  2   Tribalism
+  218  5722  Mineral        1   Community
+  219  5735  Totally alien  9   Corporation
+  220  5764  Totally alien  8   Corporation
+  221  5770  Humanoid       2   Democracy
+  222  5786  Arachnid       8   Technocracy
+  223  5805  Insectoid      8   Imperialism
+  224  5807  Totally alien  1   Anarchy
+  225  5842  Ursoid         9   Corporation
+  226  5886  Totally alien  9   Monarchy
+  227  5891  Totally alien  8   Monarchy
+  228  5909  Porcine        9   Monarchy
+  229  5912  Mineral        2   Community
+  230  5944  Amphibian      2   Monarchy
+  231  5945  Totally alien  1   Community
+  232  5967  Totally alien  9   Theocracy
+  233  5979  Totally alien  5   Meritocracy
+  234  6001  Serpentile     5   Bureaucracy
+  235  6043  Vegetal        5   Syndicate
+  236  6058  Totally alien  9   Monarchy
+  237  6096  Totally alien  9   Corporation
+  238  6101  Totally alien  9   Ploutocracy
+  239  6112  Totally alien  5   Corporation
+  240  6116  Humanoid       5   Republic
+  241  6127  Humanoid       2   Balkanization
+  242  6225  Reptilian      9   Corporation
+  243  6270  Porcine        8   Corporation
+  244  6352  Porcine        2   Anarchy
+  245  6356  Feline         9   Corporation
+  246  6385  Totally alien  9   Corporation
+  247  6386  Totally alien  5   Republic
+  248  6485  Porcine        3   Anarchy
+  249  6521  Reptilian      9   Republic
+  250  6552  Totally alien  9   Monarchy
+  251  6553  Totally alien  9   Technocracy
+  252  6592  Totally alien  5   Tribalism
+  253  6592  Humanoid       9   Corporation
+  254  6592  Humanoid       8   Balkanization
+  255  6597  Reptilian      9   Monarchy
+  256  6673  Insectoid      5   Bureaucracy
+  257  6674  Humanoid       9   Imperialism
+  258  6675  Reptilian      9   Corporation
+  259  6705  Reptilian      9   Monarchy
+  260  6709  Totally alien  5   Ploutocracy
+  261  6734  Mineral        9   Theocracy
+  262  6756  Vegetal        9   Dictatorship
+  263  6792  Totally alien  9   Technocracy
+  264  6805  Insectoid      9   Technocracy
+  265  6824  Totally alien  8   Bureaucracy
+  266  6831  Totally alien  8   Syndicate
+  267  6887  Insectoid      5   Bureaucracy
+  268  6904  Picthinine     9   Theocracy
+  269  6913  Mineral        2   Theocracy
+  270  6918  Feline         1   Theocracy
+  271  6952  Mineral        2   Anarchy
+  272  6953  Insectoid      9   Theocracy
+  273  6957  Totally alien  9   Dictatorship
+  274  6996  Liquid         4   Theocracy
+  275  7016  Totally alien  9   Theocracy
+  276  7079  Humanoid       1   Monarchy
+  277  7081  Crustacean     8   Bureaucracy
+  278  7098  Avian          9   Technocracy
+  279  7109  Totally alien  9   Balkanization
+  280  7140  Totally alien  8   Bureaucracy
+  281  7174  Totally alien  9   Balkanization
+  282  7181  Humanoid       9   Balkanization
+  283  7271  Reptilian      5   Anarchy
+  284  7335  Vegetal        5   Meritocracy
+  285  7345  Totally alien  5   Democracy
+  286  7348  Humanoid       8   Corporation
+  287  7379  Mineral        5   Bureaucracy
+  288  7513  Reptilian      9   Republic
+  289  7531  Humanoid       2   Anarchy
+  290  7535  Arachnid       2   Anarchy
+  291  7579  Totally alien  5   Corporation
+  292  7583  Totally alien  2   Tribalism
+  293  7601  Totally alien  9   Balkanization
+  294  7623  Totally alien  9   Corporation
+  295  7644  Totally alien  2   Theocracy
+  296  7655  Totally alien  9   Imperialism
+  297  7656  Mineral        9   Imperialism
+  298  7716  Vegetal        1   Democracy
+  299  7758  Humanoid       2   Anarchy
+  300  7779  Humanoid       9   Republic
+  301  7799  Reptilian      5   Bureaucracy
+  302  7838  Totally alien  2   Anarchy
+  303  7851  Totally alien  9   Bureaucracy
+  304  7884  Humanoid       1   Monarchy
+  305  7903  Humanoid       8   Technocracy
+  306  7919  Crustacean     9   Bureaucracy
+  307  7956  Reptilian      9   Monarchy
+  308  8002  Vegetal        9   Corporation
+  309  8024  Amphibian      9   Technocracy
+  310  8077  Humanoid       1   Balkanization
+  311  8079  Insectoid      9   Theocracy
+  312  8149  Humanoid       9   Bureaucracy
+  313  8171  Rodent         8   Dictatorship
+  314  8187  Totally alien  2   Theocracy
+  315  8201  Totally alien  9   Bureaucracy
+  316  8204  Reptilian      9   Theocracy
+  317  8222  Totally alien  8   Imperialism
+  318  8234  Canine         9   Imperialism
+  319  8260  Humanoid       8   Aristocracy
+  320  8263  Totally alien  8   Theocracy
+  321  8293  Ursoid         1   Balkanization
+  322  8294  Totally alien  1   Monarchy
+  323  8297  Totally alien  9   Dictatorship
+  324  8302  Totally alien  5   Balkanization
+  325  8324  Humanoid       8   Republic
+  326  8367  Humanoid       9   Dictatorship
+  327  8394  Humanoid       9   Syndicate
+  328  8417  Humanoid       1   Tribalism
+  329  8445  Totally alien  9   Imperialism
+  330  8467  Totally alien  9   Technocracy
+  331  8484  Totally alien  2   Theocracy
+  332  8550  Totally alien  9   Dictatorship
+  333  8568  Reptilian      2   Democracy
+  334  8577  Amphibian      5   Dictatorship
+  335  8600  Humanoid       9   Balkanization
+  336  8633  Insectoid      9   Bureaucracy
+  337  8670  Humanoid       2   Monarchy
+  338  8719  Totally alien  8   Technocracy
+  339  8749  Totally alien  2   Monarchy
+  340  8749  Humanoid       2   Democracy
+  341  8789  Totally alien  8   Corporation
+  342  8799  Humanoid       2   Democracy
+  343  8854  Reptilian      1   Tribalism
+  344  8857  Totally alien  9   Republic
+  345  8858  Mineral        9   Technocracy
+  346  8906  Rodent         5   Balkanization
+  347  8923  Mineral        8   Theocracy
+  348  8928  Insectoid      2   Tribalism
+  349  8930  Totally alien  1   Democracy
+  350  8962  Humanoid       2   Monarchy
+  351  8998  Serpentile     9   Dictatorship
+  352  9012  Reptilian      9   Imperialism
+  353  9027  Mineral        1   Tribalism
+  354  9060  Totally alien  9   Republic
+  355  9078  Totally alien  5   Theocracy
+  356  9080  Feline         1   Monarchy
+  357  9098  Humanoid       2   Anarchy
+  358  9105  Mineral        2   Theocracy
+  359  9193  Totally alien  8   Imperialism
+  360  9201  Humanoid       1   Tribalism
+  361  9280  Insectoid      2   Theocracy
+  362  9285  Picthinine     8   Monarchy
+  363  9309  Totally alien  9   Monarchy
+  364  9319  Humanoid       9   Theocracy
+  365  9322  Totally alien  9   Republic
+  366  9350  Vegetal        2   Balkanization
+  367  9351  Porcine        1   Tribalism
+  368  9363  Humanoid       1   Democracy
+  369  9377  Reptilian      9   Corporation
+  370  9381  Animal         8   Technocracy
+  371  9393  Ursoid         8   Republic
+  372  9404  Totally alien  9   Theocracy
+  373  9414  Humanoid       8   Republic
+  374  9456  Vegetal        8   Monarchy
+  375  9461  Humanoid       2   Community
+  376  9466  Totally alien  5   Corporation
+  377  9490  Humanoid       9   Bureaucracy
+  378  9534  Totally alien  9   Republic
+  379  9552  Humanoid       8   Technocracy
+  380  9578  Feline         8   Technocracy
+  381  9656  Amphibian      1   Monarchy
+  382  9658  Totally alien  1   Balkanization
+  383  9691  Avian          9   Bureaucracy
+  384  9703  Humanoid       5   Imperialism
+  385  9742  Totally alien  5   Bureaucracy
+  386  9782  Totally alien  7   Technocracy
+  387  9783  Totally alien  9   Republic
+  388  9787  Totally alien  2   Democracy
+  389  9814  Humanoid       9   Monarchy
+  390  9833  Reptilian      9   Theocracy
+  391  9873  Canine         2   Monarchy
+  392  9882  Totally alien  2   Balkanization
+  393  9893  Totally alien  5   Balkanization
+  394  9897  Totally alien  8   Monarchy
+  395  9898  Mineral        9   Bureaucracy
+  396  9932  Totally alien  2   Tribalism
+  397  9964  Crustacean     2   Anarchy
+  398  9974  Reptilian      5   Technocracy
+  399 10073  Humanoid       8   Monarchy
+  400 10142  Totally alien  8   Dictatorship
+  401 10167  Reptilian      9   Dictatorship
+  402 10177  Mineral        8   Bureaucracy
+  403 10324  Insectoid      9   Theocracy
+  404 10364  Geometric      1   Anarchy
+  405 10453  Mineral        9   Theocracy
+  406 10457  Rodent         1   Balkanization
+  407 10463  Canine         8   Oligarchy
+  408 10464  Mineral        1   Democracy
+  409 10480  Mineral        8   Dictatorship
+  410 10484  Animal         9   Computer Oligarchy
+  411 10559  Totally alien  1   Anarchy
+  412 10580  Totally alien  9   Technocracy
+  413 10591  Canine         9   Monarchy
+  414 10622  Amphibian      5   Dictatorship
+  415 10638  Totally alien  2   Community
+  416 10701  Totally alien  5   Syndicate
+  417 10722  Centauroid     1   Theocracy
+  418 10729  Crustacean     9   Bureaucracy
+  419 10736  Mineral        2   Balkanization
+  420 10746  Reptilian      2   Anarchy
+  421 10766  Arachnid       8   Theocracy
+  422 10787  Feline         1   Anarchy
+  423 10792  Reptilian      9   Technocracy
+  424 10826  Totally alien  2   Democracy
+  425 10838  Reptilian      9   Dictatorship
+  426 10878  Totally alien  8   Theocracy
+  427 10916  Humanoid       2   Anarchy
+  428 10939  Totally alien  2   Community
+  429 10946  Humanoid       9   Corporation
+  430 10959  Mineral        2   Democracy
+  431 10974  Insectoid      8   Bureaucracy
+  432 10977  Rodent         2   Community
+  433 11005  Rodent         8   Theocracy
+  434 11007  Totally alien  5   Dictatorship
+  435 11018  Totally alien  9   Dictatorship
+  436 11047  Crustacean     8   Technocracy
+  437 11068  Totally alien  2   Balkanization
+  438 11068  Totally alien  7   Dictatorship
+  439 11079  Humanoid       9   Corporation
+  440 11090  Insectoid      9   Technocracy
+  441 11103  Mineral        9   Oligarchy
+  442 11121  Insectoid      2   Balkanization
+  443 11123  Totally alien  8   Ploutocracy
+  444 11128  Totally alien  8   Republic
+  445 11134  Totally alien  6   Balkanization
+  446 11152  Feline         9   Dictatorship
+  447 11186  Totally alien  9   Bureaucracy
+  448 11206  Totally alien  5   Balkanization
+  449 11221  Totally alien  1   Democracy
+  450 11229  Humanoid       7   Theocracy
+  451 11251  Insectoid      8   Theocracy
+  452 11263  Humanoid       8   Corporation
+  453 11274  Totally alien  9   Utopia
+  454 11296  Humanoid       1   Community
+  455 11307  Totally alien  9   Republic
+  456 11317  Humanoid       6   Technocracy
+  457 11360  Geometric      9   Corporation
+  458 11375  Humanoid       9   Monarchy
+  459 11414  Humanoid       2   Tribalism
+  460 11471  Totally alien  1   Balkanization
+  461 11479  Reptilian      9   Matriarchy
+  462 11487  Reptilian      2   Theocracy
+  463 11510  Totally alien  1   Democracy
+  464 11523  Humanoid       1   Democracy
+  465 11536  Totally alien  1   Community
+  466 11590  Humanoid       9   Monarchy
+  467 11594  Totally alien  8   Bureaucracy
+  468 11595  Totally alien  6   Bureaucracy
+  469 11602  Totally alien  5   Dictatorship
+  470 11606  Mineral        9   Bureaucracy
+  471 11641  Totally alien  9   Corporation
+  472 11665  Totally alien  9   Republic
+  473 11740  Totally alien  2   Theocracy
+  474 11808  Avian          9   Technocracy
+  475 11818  Mineral        6   Technocracy
+  476 11825  Rodent         2   Theocracy
+  477 11850  Animal         5   Balkanization
+  478 11929  Avian          9   Technocracy
+  479 11935  Totally alien  2   Democracy
+  480 11936  Humanoid       9   Dictatorship
+  481 11947  Arachnid       9   Imperialism
+  482 11959  Insectoid      8   Theocracy
+  483 11981  Humanoid       5   Corporation
+  484 12020  Ursoid         5   Syndicate
+  485 12037  Humanoid       9   Technocracy
+  486 12067  Reptilian      9   Monarchy
+  487 12070  Reptilian      8   Dictatorship
+  488 12083  Humanoid       2   Theocracy
+  489 12086  Totally alien  8   Theocracy
+  490 12144  Humanoid       8   Imperialism
+  491 12264  Reptilian      9   Monarchy
+  492 12270  Humanoid       2   Tribalism
+  493 12299  Centauroid     5   Dictatorship
+  494 12341  Humanoid       2   Monarchy
+  495 12341  Canine         2   Democracy
+  496 12376  Amphibian      2   Anarchy
+  497 12400  Humanoid       2   Democracy
+  498 12404  Porcine        9   Balkanization
+  499 12409  Totally alien  9   Dictatorship
+  500 12461  Totally alien  9   Balkanization
+  501 12501  Canine         8   Republic
+  502 12506  Reptilian      9   Corporation
+  503 12513  Totally alien  8   Corporation
+  504 12627  Totally alien  9   Bureaucracy
+  505 12629  Humanoid       9   Dictatorship
+  506 12629  Humanoid       2   Anarchy
+  507 12732  Totally alien  9   Bureaucracy
+  508 12734  Reptilian      9   Technocracy
+  509 12736  Totally alien  8   Balkanization
+  510 12743  Amoebic        9   Imperialism
+  511 12745  Reptilian      9   Monarchy
+  512 12759  Totally alien  2   Balkanization
+  513 12770  Humanoid       7   Balkanization
+  514 12784  Avian          8   Imperialism
+  515 12812  Humanoid       8   Matriarchy
+  516 12844  Amphibian      9   Bureaucracy
+  517 12899  Insectoid      2   Community
+  518 12929  Mineral        2   Tribalism
+  519 12938  Totally alien  8   Technocracy
+  520 12953  Centauroid     8   Theocracy
+  521 12967  Totally alien  2   Tribalism
+  522 12977  Reptilian      9   Oligarchy
+  523 13078  Rodent         9   Syndicate
+  524 13125  Totally alien  2   Anarchy
+  525 13164  Animal         1   Balkanization
+  526 13166  Totally alien  5   Monarchy
+  527 13172  Totally alien  5   Bureaucracy
+  528 13212  Humanoid       5   Bureaucracy
+  529 13226  Totally alien  8   Federation
+  530 13233  Porcine        7   Theocracy
+  531 13239  Humanoid       9   Dictatorship
+  532 13272  Humanoid       2   Tribalism
+  533 13336  Crustacean     2   Tribalism
+  534 13337  Animal         9   Balkanization
+  535 13383  Totally alien  8   Corporation
+  536 13426  Mineral        8   Imperialism
+  537 13521  Totally alien  2   Community
+  538 13535  Totally alien  9   Corporation
+  539 13562  Totally alien  2   Democracy
+  540 13578  Totally alien  9   Technocracy
+  541 13585  Totally alien  1   Anarchy
+  542 13593  Animal         9   Computer Oligarchy
+  543 13628  Totally alien  8   Bureaucracy
+  544 13633  Insectoid      5   Tribalism
+  545 13661  Picthinine     2   Theocracy
+  546 13672  Reptilian      9   Oligarchy
+  547 13724  Mineral        9   Oligarchy
+  548 13767  Humanoid       9   Republic
+  549 13783  Rodent         6   Republic
+  550 13793  Mineral        9   Dictatorship
+  551 13803  Totally alien  8   Imperialism
+  552 13829  Humanoid       9   Bureaucracy
+  553 13929  Rodent         8   Monarchy
+  554 13968  Totally alien  9   Technocracy
+  555 14040  Totally alien  9   Republic
+  556 14054  Totally alien  8   Theocracy
+  557 14070  Totally alien  9   Dictatorship
+  558 14080  Animal         5   Technocracy
+  559 14086  Porcine        8   Technocracy
+  560 14090  Totally alien  5   Dictatorship
+  561 14103  Vegetal        2   Anarchy
+  562 14103  Reptilian      5   Meritocracy
+  563 14106  Crustacean     9   Balkanization
+  564 14127  Totally alien  2   Democracy
+  565 14177  Totally alien  5   Syndicate
+  566 14196  Totally alien  9   Dictatorship
+  567 14218  Vegetal        8   Republic
+  568 14224  Humanoid       2   Monarchy
+  569 14276  Humanoid       5   Bureaucracy
+  570 14294  Humanoid       2   Balkanization
+  571 14294  Totally alien  3   Democracy
+  572 14310  Totally alien  9   Republic
+  573 14325  Totally alien  1   Community
+  574 14378  Humanoid       8   Corporation
+  575 14397  Insectoid      9   Republic
+  576 14412  Feline         1   Theocracy
+  577 14414  Totally alien  5   Anarchy
+  578 14426  Totally alien  2   Tribalism
+  579 14467  Totally alien  2   Theocracy
+  580 14478  Humanoid       9   Theocracy
+  581 14531  Humanoid       1   Tribalism
+  582 14575  Arachnid       5   Theocracy
+  583 14576  Porcine        1   Monarchy
+  584 14622  Totally alien  9   Monarchy
+  585 14642  Reptilian      5   Theocracy
+  586 14646  Totally alien  5   Theocracy
+  587 14658  Rodent         1   Tribalism
+  588 14709  Serpentile     5   Technocracy
+  589 14740  Insectoid      5   Theocracy
+  590 14779  Liquid         1   Theocracy
+  591 14786  Mineral        2   Monarchy
+  592 14836  Animal         9   Technocracy
+  593 14873  Animal         9   Dictatorship
+  594 14888  Mineral        2   Community
+  595 14914  Reptilian      8   Republic
+  596 14920  Humanoid       2   Balkanization
+  597 15019  Humanoid       9   Imperialism
+  598 15025  Totally alien  2   Community
+  599 15052  Reptilian      2   Monarchy
+  600 15068  Totally alien  1   Monarchy
+  601 15072  Reptilian      5   Republic
+  602 15087  Liquid         1   Monarchy
+  603 15174  Animal         9   Balkanization
+  604 15205  Reptilian      2   Tribalism
+  605 15239  Mineral        1   Balkanization
+  606 15264  Humanoid       1   Community
+  607 15278  Reptilian      9   Imperialism
+  608 15286  Totally alien  9   Monarchy
+  609 15289  Porcine        2   Tribalism
+  610 15292  Totally alien  8   Monarchy
+  611 15347  Centauroid     9   Dictatorship
+  612 15357  Crustacean     9   Theocracy
+  613 15387  Humanoid       8   Utopia
+  614 15418  Porcine        9   Theocracy
+  615 15433  Humanoid       2   Monarchy
+  616 15439  Totally alien  2   Monarchy
+  617 15518  Humanoid       5   Republic
+  618 15521  Totally alien  1   Community
+  619 15534  Canine         8   Imperialism
+  620 15539  Humanoid       8   Balkanization
+  621 15569  Totally alien  9   Republic
+  622 15613  Humanoid       2   Balkanization
+  623 15670  Rodent         8   Monarchy
+  624 15683  Totally alien  8   Dictatorship
+  625 15714  Reptilian      1   Monarchy
+  626 15726  Totally alien  9   Balkanization
+  627 15789  Reptilian      9   Imperialism
+  628 15789  Totally alien  8   Ploutocracy
+  629 15861  Totally alien  8   Corporation
+  630 15866  Serpentile     2   Community
+  631 15889  Totally alien  1   Monarchy
+  632 15901  Totally alien  5   Monarchy
+  633 15901  Reptilian      9   Technocracy
+  634 15902  Totally alien  9   Balkanization
+  635 15939  Totally alien  5   Theocracy
+  636 15944  Reptilian      9   Oligarchy
+  637 16074  Totally alien  5   Theocracy
+  638 16115  Totally alien  9   Dictatorship
+  639 16130  Reptilian      8   Corporation
+  640 16137  Totally alien  9   Republic
+  641 16185  Reptilian      2   Anarchy
+  642 16217  Humanoid       5   Technocracy
+  643 16228  Totally alien  9   Balkanization
+  644 16245  Humanoid       9   Balkanization
+  645 16271  Humanoid       1   Balkanization
+  646 16315  Humanoid       2   Community
+  647 16326  Totally alien  1   Tribalism
+  648 16359  Totally alien  2   Community
+  649 16366  Mineral        2   Theocracy
+  650 16374  Totally alien  8   Theocracy
+  651 16457  Totally alien  5   Democracy
+  652 16482  Humanoid       5   Republic
+  653 16510  Humanoid       6   Dictatorship
+  654 16525  Reptilian      9   Bureaucracy
+  655 16526  Totally alien  9   Balkanization
+  656 16553  Reptilian      9   Dictatorship
+  657 16607  Insectoid      2   Community
+  658 16690  Feline         9   Theocracy
+  659 16728  Humanoid       8   Matriarchy
+  660 16784  Totally alien  9   Dictatorship
+  661 16815  Totally alien  1   Tribalism
+  662 16819  Totally alien  9   Balkanization
+  663 16891  Reptilian      1   Monarchy
+  664 16981  Totally alien  5   Republic
+  665 16982  Mineral        4   Theocracy
+  666 16983  Amphibian      2   Anarchy
+  667 17004  Reptilian      1   Community
+  668 17044  Humanoid       8   Technocracy
+  669 17105  Mineral        9   Theocracy
+  670 17126  Totally alien  8   Utopia
+  671 17169  Totally alien  2   Community
+  672 17169  Mineral        9   Dictatorship
+  673 17170  Amphibian      8   Monarchy
+  674 17175  Canine         9   Aristocracy
+  675 17198  Totally alien  5   Balkanization
+  676 17277  Porcine        1   Monarchy
+  677 17379  Mineral        9   Balkanization
+  678 17383  Amphibian      1   Community
+  679 17387  Totally alien  9   Monarchy
+  680 17390  Insectoid      8   Theocracy
+  681 17422  Animal         5   Corporation
+  682 17497  Totally alien  2   Balkanization
+  683 17501  Humanoid       8   Theocracy
+  684 17554  Insectoid      9   Corporation
+  685 17586  Reptilian      1   Anarchy
+  686 17615  Humanoid       2   Tribalism
+  687 17642  Insectoid      8   Technocracy
+  688 17713  Humanoid       8   Stochastic
+  689 17777  Humanoid       2   Tribalism
+  690 17908  Crustacean     8   Republic
+  691 17922  Totally alien  1   Community
+  692 17924  Humanoid       5   Corporation
+  693 17933  Picthinine     8   Technocracy
+  694 17957  Humanoid       8   Republic
+  695 18009  Mineral        8   Technocracy
+  696 18037  Insectoid      1   Monarchy
+  697 18074  Insectoid      8   Technocracy
+  698 18114  Mineral        8   Monarchy
+  699 18154  Totally alien  8   Republic
+  700 18164  Totally alien  4   Corporation
+  701 18185  Mineral        5   Republic
+  702 18229  Porcine        8   Federation
+  703 18249  Totally alien  2   Theocracy
+  704 18280  Reptilian      8   Corporation
+  705 18333  Totally alien  9   Theocracy
+  706 18379  Reptilian      8   Corporation
+  707 18396  Humanoid       9   Technocracy
+  708 18397  Avian          9   Imperialism
+  709 18420  Humanoid       9   Theocracy
+  710 18452  Totally alien  5   Community
+  711 18460  Rodent         8   Theocracy
+  712 18476  Totally alien  9   Dictatorship
+  713 18478  Humanoid       2   Tribalism
+  714 18483  Totally alien  9   Dictatorship
+  715 18511  Humanoid       5   Utopia
+  716 18528  Mineral        8   Aristocracy
+  717 18536  Totally alien  9   Corporation
+  718 18548  Reptilian      8   Republic
+  719 18571  Humanoid       9   Imperialism
+  720 18603  Reptilian      9   Dictatorship
+  721 18610  Humanoid       8   Ploutocracy
+  722 18676  Picthinine     5   Corporation
+  723 18732  Humanoid       5   Imperialism
+  724 18750  Insectoid      9   Dictatorship
+  725 18787  Humanoid       9   Dictatorship
+  726 18803  Crustacean     9   Balkanization
+  727 18858  Reptilian      8   Meritocracy
+  728 18935  Totally alien  5   Monarchy
+  729 18938  Totally alien  1   Balkanization
+  730 18979  Totally alien  8   Monarchy
+  731 18981  Totally alien  2   Monarchy
+  732 18993  Humanoid       3   Balkanization
+  733 19054  Totally alien  1   Balkanization
+  734 19114  Totally alien  2   Democracy
+  735 19117  Reptilian      9   Theocracy
+  736 19122  Mechanoid      6   Anarchy
+  737 19129  Humanoid       8   Oligarchy
+  738 19129  Humanoid       2   Balkanization
+  739 19143  Totally alien  2   Tribalism
+  740 19243  Gaseous        1   Theocracy
+  741 19258  Humanoid       2   Tribalism
+  742 19276  Totally alien  1   Theocracy
+  743 19280  Totally alien  8   Technocracy
+  744 19310  Vegetal        9   Ploutocracy
+  745 19311  Totally alien  8   Dictatorship
+  746 19312  Insectoid      2   Theocracy
+  747 19321  Totally alien  2   Anarchy
+  748 19338  Humanoid       8   Theocracy
+  749 19354  Totally alien  2   Tribalism
+  750 19481  Avian          2   Balkanization
+  751 19490  Humanoid       9   Bureaucracy
+  752 19510  Totally alien  2   Balkanization
+  753 19516  Totally alien  8   Republic
+  754 19527  Humanoid       9   Technocracy
+  755 19533  Porcine        5   Balkanization
+  756 19549  Totally alien  1   Community
+  757 19598  Arachnid       2   Anarchy
+  758 19603  Humanoid       2   Tribalism
+  759 19610  Totally alien  1   Tribalism
+  760 19624  Reptilian      5   Corporation
+  761 19625  Totally alien  8   Bureaucracy
+  762 19638  Reptilian      9   Bureaucracy
+  763 19651  Insectoid      2   Theocracy
+  764 19677  Avian          2   Democracy
+  765 19683  Animal         9   Monarchy
+  766 19715  Reptilian      1   Community
+  767 19736  Totally alien  9   Technocracy
+  768 19769  Humanoid       2   Anarchy
+  769 19839  Reptilian      8   Republic
+  770 19842  Vegetal        8   Imperialism
+  771 19924  Reptilian      9   Bureaucracy
+  772 19949  Animal         2   Balkanization
+  773 19954  Picthinine     8   Theocracy
+  774 19964  Picthinine     9   Bureaucracy
+  775 19972  Serpentile     1   Tribalism
+  776 20002  Totally alien  2   Anarchy
+  777 20063  Humanoid       9   Theocracy
+  778 20064  Humanoid       8   Dictatorship
+  779 20089  Arachnid       8   Bureaucracy
+  780 20126  Totally alien  9   Republic
+  781 20136  Humanoid       9   Theocracy
+  782 20153  Humanoid       5   Corporation
+  783 20213  Totally alien  1   Anarchy
+  784 20218  Totally alien  5   Balkanization
+  785 20264  Totally alien  8   Corporation
+  786 20272  Totally alien  4   Anarchy
+  787 20326  Totally alien  8   Bureaucracy
+  788 20347  Mineral        1   Anarchy
+  789 20426  Humanoid       6   Bureaucracy
+  790 20522  Animal         8   Theocracy
+  791 20537  Mineral        5   Imperialism
+  792 20620  Humanoid       5   Meritocracy
+  793 20641  Totally alien  2   Anarchy
+  794 20643  Centauroid     2   Democracy
+  795 20652  Humanoid       1   Monarchy
+  796 20662  Humanoid       2   Community
+  797 20682  Totally alien  1   Balkanization
+  798 20705  Crustacean     9   Imperialism
+  799 20723  Totally alien  8   Republic
+  800 20729  Insectoid      9   Imperialism
+  801 20796  Porcine        5   Monarchy
+  802 20816  Arachnid       9   Dictatorship
+  803 20822  Amphibian      9   Aristocracy
+  804 20833  Humanoid       5   Dictatorship
+  805 20867  Humanoid       2   Tribalism
+  806 20897  Totally alien  2   Democracy
+  807 20930  Humanoid       8   Corporation
+  808 20963  Humanoid       9   Matriarchy
+  809 20972  Totally alien  5   Theocracy
+  810 20975  Humanoid       8   Corporation
+  811 20994  Reptilian      8   Republic
+  812 21001  Centauroid     2   Balkanization
+  813 21006  Humanoid       1   Tribalism
+  814 21071  Totally alien  5   Imperialism
+  815 21087  Insectoid      2   Balkanization
+  816 21125  Reptilian      1   Anarchy
+  817 21168  Totally alien  5   Dictatorship
+  818 21220  Rodent         9   Imperialism
+  819 21245  Insectoid      9   Dictatorship
+  820 21291  Mineral        9   Bureaucracy
+  821 21291  Amphibian      2   Theocracy
+  822 21312  Totally alien  8   Republic
+  823 21327  Humanoid       9   Republic
+  824 21361  Totally alien  2   Monarchy
+  825 21366  Rodent         9   Imperialism
+  826 21456  Humanoid       2   Democracy
+  827 21463  Totally alien  2   Democracy
+  828 21517  Humanoid       2   Theocracy
+  829 21540  Totally alien  1   Anarchy
+  830 21571  Totally alien  9   Monarchy
+  831 21575  Humanoid       9   Balkanization
+  832 21626  Totally alien  9   Theocracy
+  833 21627  Totally alien  5   Technocracy
+  834 21635  Amphibian      9   Dictatorship
+  835 21645  Humanoid       9   Theocracy
+  836 21647  Insectoid      8   Technocracy
+  837 21686  Reptilian      2   Anarchy
+  838 21706  Reptilian      9   Imperialism
+  839 21735  Humanoid       2   Balkanization
+  840 21772  Totally alien  5   Republic
+  841 21972  Humanoid       9   Theocracy
+  842 21990  Totally alien  8   Syndicate
+  843 22000  Totally alien  2   Theocracy
+  844 22025  Totally alien  2   Tribalism
+  845 22037  Totally alien  9   Meritocracy
+  846 22043  Humanoid       2   Anarchy
+  847 22068  Totally alien  5   Republic
+  848 22104  Totally alien  5   Monarchy
+  849 22110  Totally alien  9   Theocracy
+  850 22183  Porcine        3   Community
+  851 22185  Porcine        9   Dictatorship
+  852 22197  Crustacean     9   Republic
+  853 22236  Reptilian      1   Balkanization
+  854 22262  Totally alien  5   Gerontocracy
+  855 22287  Porcine        9   Bureaucracy
+  856 22297  Porcine        8   Corporation
+  857 22298  Humanoid       9   Corporation
+  858 22313  Totally alien  2   Tribalism
+  859 22366  Ursoid         2   Tribalism
+  860 22407  Humanoid       9   Republic
+  861 22425  Totally alien  8   Monarchy
+  862 22446  Humanoid       2   Tribalism
+  863 22484  Insectoid      8   Federation
+  864 22485  Crustacean     8   Bureaucracy
+  865 22505  Porcine        8   Republic
+  866 22520  Reptilian      1   Theocracy
+  867 22531  Totally alien  8   Corporation
+  868 22593  Totally alien  8   Stochastic
+  869 22600  Humanoid       2   Democracy
+  870 22639  Serpentile     2   Balkanization
+  871 22685  Totally alien  1   Theocracy
+  872 22738  Mineral        5   Corporation
+  873 22822  Animal         5   Technocracy
+  874 22831  Totally alien  9   Balkanization
+  875 22897  Totally alien  8   Corporation
+  876 22901  Reptilian      2   Theocracy
+  877 22998  Totally alien  9   Monarchy
+  878 23005  Humanoid       1   Community
+  879 23067  Amphibian      8   Bureaucracy
+  880 23120  Humanoid       9   Imperialism
+  881 23121  Totally alien  5   Republic
+  882 23128  Totally alien  9   Republic
+  883 23178  Reptilian      9   Technocracy
+  884 23190  Totally alien  9   Theocracy
+  885 23264  Vegetal        9   Balkanization
+  886 23336  Totally alien  9   Technocracy
+  887 23371  Reptilian      2   Monarchy
+  888 23471  Totally alien  5   Bureaucracy
+  889 23524  Humanoid       2   Balkanization
+  890 23565  Reptilian      6   Corporation
+  891 23600  Totally alien  9   Corporation
+  892 23601  Humanoid       5   Theocracy
+  893 23657  Vegetal        9   Bureaucracy
+  894 23741  Animal         1   Community
+  895 23741  Avian          5   Balkanization
+  896 23767  Totally alien  5   Gerontocracy
+  897 23791  Humanoid       5   Oligarchy
+  898 23827  Totally alien  8   Oligarchy
+  899 23906  Totally alien  9   Technocracy
+  900 23931  Humanoid       9   Theocracy
+  901 23945  Humanoid       8   Theocracy
+  902 23953  Humanoid       1   Monarchy
+  903 23960  Humanoid       9   Monarchy
+  904 23977  Feline         9   Utopia
+  905 23991  Totally alien  9   Republic
+  906 24025  Totally alien  1   Monarchy
+  907 24025  Humanoid       9   Imperialism
+  908 24039  Totally alien  8   Balkanization
+  909 24060  Humanoid       8   Dictatorship
+  910 24090  Totally alien  2   Anarchy
+  911 24127  Humanoid       8   Theocracy
+  912 24132  Humanoid       9   Republic
+  913 24147  Ursoid         1   Tribalism
+  914 24180  Mineral        9   Federation
+  915 24290  Energetic      8   Dictatorship
+  916 24291  Insectoid      9   Imperialism
+  917 24346  Animal         8   Monarchy
+  918 24350  Totally alien  9   Technocracy
+  919 24352  Totally alien  1   Tribalism
+  920 24372  Totally alien  8   Theocracy
+  921 24419  Reptilian      8   Syndicate
+  922 24437  Porcine        2   Democracy
+  923 24449  Insectoid      9   Corporation
+  924 24459  Humanoid       1   Theocracy
+  925 24509  Totally alien  8   Theocracy
+  926 24514  Humanoid       9   Technocracy
+  927 24526  Totally alien  8   Republic
+  928 24641  Totally alien  8   Corporation
+  929 24686  Reptilian      9   Dictatorship
+  930 24800  Humanoid       9   Imperialism
+  931 24828  Reptilian      8   Technocracy
+  932 24829  Animal         2   Balkanization
+  933 24835  Totally alien  9   Dictatorship
+  934 24915  Canine         9   Monarchy
+  935 24916  Totally alien  8   Technocracy
+  936 24957  Humanoid       8   Gerontocracy
+  937 25121  Humanoid       2   Democracy
+  938 25180  Geometric      9   Bureaucracy
+  939 25226  Humanoid       9   Corporation
+  940 25228  Totally alien  2   Community
+  941 25237  Reptilian      1   Balkanization
+  942 25243  Totally alien  5   Republic
+  943 25255  Totally alien  1   Balkanization
+  944 25293  Insectoid      9   Bureaucracy
+  945 25303  Totally alien  8   Corporation
+  946 25338  Humanoid       8   Balkanization
+  947 25352  Mineral        9   Imperialism
+  948 25403  Totally alien  8   Bureaucracy
+  949 25411  Insectoid      2   Tribalism
+  950 25449  Energetic      9   Technocracy
+  951 25478  Humanoid       4   Monarchy
+  952 25527  Crustacean     5   Technocracy
+  953 25534  Totally alien  8   Theocracy
+  954 25538  Insectoid      9   Bureaucracy
+  955 25548  Humanoid       8   Oligarchy
+  956 25553  Totally alien  2   Theocracy
+  957 25611  Mineral        8   Corporation
+  958 25619  Totally alien  5   Technocracy
+  959 25657  Insectoid      2   Democracy
+  960 25680  Totally alien  9   Corporation
+  961 25696  Humanoid       9   Theocracy
+  962 25737  Totally alien  9   Corporation
+  963 25744  Crustacean     8   Meritocracy
+  964 25815  Totally alien  8   Republic
+  965 25902  Arachnid       9   Theocracy
+  966 25918  Crustacean     2   Community
+  967 25938  Insectoid      2   Monarchy
+  968 25962  Totally alien  1   Democracy
+  969 25979  Totally alien  9   Republic
+  970 26016  Vegetal        5   Bureaucracy
+  971 26064  Totally alien  5   Balkanization
+  972 26075  Totally alien  7   Dictatorship
+  973 26161  Vegetal        8   Technocracy
+  974 26188  Humanoid       8   Imperialism
+  975 26224  Totally alien  9   Dictatorship
+  976 26315  Totally alien  9   Stochastic
+  977 26348  Totally alien  2   Democracy
+  978 26370  Reptilian      9   Monarchy
+  979 26400  Totally alien  8   Federation
+  980 26455  Reptilian      9   Balkanization
+  981 26459  Humanoid       8   Dictatorship
+  982 26473  Porcine        2   Balkanization
+  983 26475  Totally alien  9   Bureaucracy
+  984 26485  Animal         5   Technocracy
+  985 26510  Insectoid      9   Technocracy
+  986 26510  Avian          5   Dictatorship
+  987 26524  Crustacean     8   Imperialism
+  988 26555  Canine         2   Democracy
+  989 26575  Totally alien  1   Tribalism
+  990 26608  Totally alien  9   Dictatorship
+  991 26610  Totally alien  9   Aristocracy
+  992 26641  Vegetal        9   Oligarchy
+  993 26705  Vegetal        2   Theocracy
+  994 26729  Totally alien  8   Corporation
+  995 26798  Mineral        9   Dictatorship
+  996 26799  Totally alien  2   Tribalism
+  997 26831  Insectoid      1   Theocracy
+  998 26881  Humanoid       8   Technocracy
+  999 26893  Humanoid       6   Theocracy
+ 1000 26895  Rodent         9   Balkanization
+ 1001 26897  Totally alien  9   Monarchy
+ 1002 26900  Insectoid      9   Theocracy
+ 1003 26907  Totally alien  9   Aristocracy
+ 1004 26907  Totally alien  2   Theocracy
+ 1005 26984  Humanoid       5   Monarchy
+ 1006 27042  Reptilian      2   Community
+ 1007 27056  Insectoid      9   Republic
+ 1008 27091  Energetic      8   Corporation
+ 1009 27104  Humanoid       9   Imperialism
+ 1010 27179  Totally alien  1   Theocracy
+ 1011 27207  Humanoid       2   Anarchy
+ 1012 27215  Humanoid       2   Theocracy
+ 1013 27300  Totally alien  9   Balkanization
+ 1014 27337  Porcine        2   Democracy
+ 1015 27351  Reptilian      1   Community
+ 1016 27375  Mineral        5   Balkanization
+ 1017 27387  Mineral        9   Corporation
+ 1018 27391  Vegetal        8   Republic
+ 1019 27450  Humanoid       9   Oligarchy
+ 1020 27470  Humanoid       5   Dictatorship
+ 1021 27472  Humanoid       5   Balkanization
+ 1022 27508  Humanoid       2   Anarchy
+ 1023 27520  Totally alien  2   Theocracy
+ 1024 27559  Humanoid       9   Balkanization
+ 1025 27608  Vegetal        2   Monarchy
+ 1026 27639  Reptilian      9   Monarchy
+ 1027 27685  Totally alien  9   Technocracy
+ 1028 27687  Reptilian      8   Republic
+ 1029 27781  Totally alien  2   Theocracy
+ 1030 27815  Totally alien  9   Monarchy
+ 1031 27860  Totally alien  8   Imperialism
+ 1032 27886  Insectoid      9   Meritocracy
+ 1033 27891  Reptilian      1   Democracy
+ 1034 27923  Totally alien  8   Oligarchy
+ 1035 27930  Totally alien  8   Theocracy
+ 1036 27935  Porcine        8   Imperialism
+ 1037 27961  Totally alien  9   Oligarchy
+ 1038 27991  Reptilian      9   Technocracy
+ 1039 27991  Humanoid       9   Monarchy
+ 1040 27994  Reptilian      9   Republic
+ 1041 28010  Humanoid       5   Theocracy
+ 1042 28017  Humanoid       5   Corporation
+ 1043 28051  Totally alien  8   Monarchy
+ 1044 28079  Humanoid       2   Monarchy
+ 1045 28104  Totally alien  9   Bureaucracy
+ 1046 28143  Totally alien  9   Technocracy
+ 1047 28208  Humanoid       9   Imperialism
+ 1048 28210  Reptilian      9   Balkanization
+ 1049 28265  Mineral        2   Tribalism
+ 1050 28300  Humanoid       1   Monarchy
+ 1051 28303  Insectoid      8   Balkanization
+ 1052 28313  Serpentile     8   Imperialism
+ 1053 28343  Humanoid       9   Bureaucracy
+ 1054 28370  Totally alien  9   Republic
+ 1055 28381  Totally alien  5   Theocracy
+ 1056 28465  Reptilian      5   Technocracy
+ 1057 28513  Humanoid       9   Corporation
+ 1058 28540  Totally alien  4   Democracy
+ 1059 28588  Totally alien  1   Anarchy
+ 1060 28619  Humanoid       1   Theocracy
+ 1061 28623  Totally alien  9   Corporation
+ 1062 28648  Totally alien  9   Theocracy
+ 1063 28656  Porcine        5   Imperialism
+ 1064 28673  Totally alien  9   Bureaucracy
+ 1065 28677  Mechanoid      8   Republic
+ 1066 28680  Totally alien  8   Corporation
+ 1067 28686  Picthinine     9   Imperialism
+ 1068 28720  Reptilian      9   Oligarchy
+ 1069 28738  Picthinine     8   Bureaucracy
+ 1070 28791  Serpentile     9   Imperialism
+ 1071 28836  Totally alien  8   Gaming Oligarchy
+ 1072 28851  Totally alien  8   Corporation
+ 1073 28866  Humanoid       8   Bureaucracy
+ 1074 28873  Animal         9   Imperialism
+ 1075 28875  Canine         2   Theocracy
+ 1076 28886  Totally alien  8   Matriarchy
+ 1077 28977  Humanoid       8   Theocracy
+ 1078 29021  Amphibian      2   Democracy
+ 1079 29027  Humanoid       2   Community
+ 1080 29071  Animal         9   Dictatorship
+ 1081 29093  Feline         9   Republic
+ 1082 29146  Totally alien  9   Theocracy
+ 1083 29193  Humanoid       8   Theocracy
+ 1084 29219  Humanoid       5   Syndicate
+ 1085 29264  Animal         1   Monarchy
+ 1086 29305  Ursoid         8   Balkanization
+ 1087 29321  Humanoid       9   Bureaucracy
+ 1088 29321  Totally alien  5   Bureaucracy
+ 1089 29333  Humanoid       9   Gaming Oligarchy
+ 1090 29384  Humanoid       2   Balkanization
+ 1091 29396  Insectoid      9   Imperialism
+ 1092 29480  Animal         8   Theocracy
+ 1093 29529  Insectoid      6   Theocracy
+ 1094 29622  Porcine        9   Technocracy
+ 1095 29639  Crustacean     8   Imperialism
+ 1096 29685  Insectoid      8   Syndicate
+ 1097 29721  Totally alien  9   Monarchy
+ 1098 29820  Avian          9   Matriarchy
+ 1099 29840  Humanoid       9   Theocracy
+ 1100 29887  Humanoid       6   Technocracy
+ 1101 29895  Totally alien  9   Dictatorship
+ 1102 29903  Totally alien  8   Theocracy
+ 1103 29925  Insectoid      9   Theocracy
+ 1104 29940  Reptilian      1   Balkanization
+ 1105 29941  Humanoid       2   Community
+ 1106 29989  Centauroid     9   Oligarchy
+ 1107 30006  Amphibian      8   Technocracy
+ 1108 30034  Totally alien  5   Stochastic
+ 1109 30038  Avian          2   Tribalism
+ 1110 30104  Humanoid       8   Republic
+ 1111 30106  Reptilian      2   Monarchy
+ 1112 30172  Humanoid       8   Theocracy
+ 1113 30219  Humanoid       9   Dictatorship
+ 1114 30233  Crustacean     8   Theocracy
+ 1115 30234  Humanoid       8   Gaming Oligarchy
+ 1116 30282  Totally alien  9   Imperialism
+ 1117 30353  Humanoid       8   Imperialism
+ 1118 30430  Totally alien  1   Democracy
+ 1119 30582  Reptilian      8   Bureaucracy
+ 1120 30607  Humanoid       8   Balkanization
+ 1121 30611  Humanoid       9   Corporation
+ 1122 30646  Totally alien  8   Bureaucracy
+ 1123 30661  Mineral        9   Technocracy
+ 1124 30696  Animal         2   Monarchy
+ 1125 30717  Mineral        9   Syndicate
+ 1126 30719  Totally alien  9   Syndicate
+ 1127 30806  Totally alien  9   Imperialism
+ 1128 30829  Humanoid       6   Theocracy
+ 1129 30845  Totally alien  5   Republic
+ 1130 30857  Humanoid       2   Monarchy
+ 1131 30870  Energetic      5   Balkanization
+ 1132 30907  Reptilian      5   Republic
+ 1133 30939  Humanoid       9   Technocracy
+ 1134 30945  Totally alien  8   Dictatorship
+ 1135 31006  Totally alien  5   Imperialism
+ 1136 31021  Mineral        2   Monarchy
+ 1137 31039  Totally alien  9   Republic
+ 1138 31070  Arachnid       9   Bureaucracy
+ 1139 31083  Totally alien  9   Theocracy
+ 1140 31132  Totally alien  9   Republic
+ 1141 31143  Totally alien  8   Technocracy
+ 1142 31143  Totally alien  9   Republic
+ 1143 31153  Humanoid       8   Oligarchy
+ 1144 31159  Canine         2   Tribalism
+ 1145 31161  Crustacean     9   Imperialism
+ 1146 31199  Humanoid       9   Technocracy
+ 1147 31252  Centauroid     2   Community
+ 1148 31261  Humanoid       2   Community
+ 1149 31289  Totally alien  4   Monarchy
+ 1150 31332  Humanoid       9   Monarchy
+ 1151 31346  Totally alien  9   Republic
+ 1152 31356  Totally alien  2   Community
+ 1153 31358  Reptilian      8   Corporation
+ 1154 31406  Avian          8   Federation
+ 1155 31470  Serpentile     6   Monarchy
+ 1156 31483  Arachnid       9   Dictatorship
+ 1157 31486  Mineral        1   Anarchy
+ 1158 31499  Totally alien  2   Tribalism
+ 1159 31526  Humanoid       5   Bureaucracy
+ 1160 31604  Insectoid      1   Theocracy
+ 1161 31632  Totally alien  9   Corporation
+ 1162 31680  Humanoid       9   Technocracy
+ 1163 31680  Humanoid       5   Bureaucracy
+ 1164 31693  Totally alien  3   Balkanization
+ 1165 31723  Totally alien  2   Tribalism
+ 1166 31776  Vegetal        8   Dictatorship
+ 1167 31808  Totally alien  8   Imperialism
+ 1168 31811  Humanoid       8   Imperialism
+ 1169 31815  Totally alien  8   Imperialism
+ 1170 31841  Totally alien  9   Imperialism
+ 1171 31844  Insectoid      8   Corporation
+ 1172 31848  Humanoid       8   Monarchy
+ 1173 31882  Totally alien  9   Dictatorship
+ 1174 31882  Totally alien  6   Monarchy
+ 1175 31891  Arachnid       9   Republic
+ 1176 31902  Totally alien  5   Republic
+ 1177 31941  Totally alien  9   Imperialism
+ 1178 31977  Totally alien  2   Tribalism
+ 1179 31988  Totally alien  8   Technocracy
+ 1180 32026  Totally alien  5   Imperialism
+ 1181 32049  Mineral        2   Monarchy
+ 1182 32094  Humanoid       2   Theocracy
+ 1183 32096  Totally alien  8   Balkanization
+ 1184 32112  Totally alien  5   Technocracy
+ 1185 32183  Humanoid       8   Computer Oligarchy
+ 1186 32191  Totally alien  2   Theocracy
+ 1187 32203  Totally alien  9   Technocracy
+ 1188 32210  Reptilian      9   Republic
+ 1189 32258  Animal         9   Ploutocracy
+ 1190 32281  Reptilian      5   Monarchy
+ 1191 32301  Humanoid       2   Theocracy
+ 1192 32312  Humanoid       8   Meritocracy
+ 1193 32327  Humanoid       8   Bureaucracy
+ 1194 32331  Vegetal        8   Technocracy
+ 1195 32338  Insectoid      1   Community
+ 1196 32339  Humanoid       8   Theocracy
+ 1197 32345  Humanoid       9   Imperialism
+ 1198 32418  Insectoid      8   Balkanization
+ 1199 32425  Insectoid      8   Matriarchy
+ 1200 32486  Totally alien  8   Oligarchy
+ 1201 32488  Humanoid       5   Technocracy
+ 1202 32489  Insectoid      9   Imperialism
+ 1203 32596  Humanoid       9   Theocracy
+ 1204 32599  Humanoid       9   Theocracy
+ 1205 32649  Mineral        1   Tribalism
+ 1206 32661  Amphibian      1   Anarchy
+ 1207 32713  Totally alien  9   Imperialism
+ 1208 32728  Serpentile     8   Bureaucracy
+ 1209 32770  Humanoid       8   Republic
+ 1210 32775  Humanoid       9   Utopia
+ 1211 32796  Totally alien  8   Republic
+ 1212 32878  Mineral        9   Corporation
+ 1213 32947  Humanoid       8   Republic
+ 1214 32954  Totally alien  1   Anarchy
+ 1215 32969  Totally alien  9   Technocracy
+ 1216 33009  Totally alien  1   Theocracy
+ 1217 33016  Vegetal        9   Technocracy
+ 1218 33040  Totally alien  9   Oligarchy
+ 1219 33136  Totally alien  2   Theocracy
+ 1220 33140  Totally alien  5   Technocracy
+ 1221 33170  Humanoid       1   Theocracy
+ 1222 33202  Totally alien  8   Balkanization
+ 1223 33211  Insectoid      6   Monarchy
+ 1224 33238  Ursoid         2   Monarchy
+ 1225 33251  Totally alien  9   Imperialism
+ 1226 33268  Totally alien  2   Tribalism
+ 1227 33272  Serpentile     5   Technocracy
+ 1228 33297  Reptilian      2   Monarchy
+ 1229 33301  Humanoid       9   Corporation
+ 1230 33305  Ursoid         9   Technocracy
+ 1231 33329  Crustacean     8   Corporation
+ 1232 33412  Centauroid     2   Monarchy
+ 1233 33420  Humanoid       8   Bureaucracy
+ 1234 33437  Porcine        9   Bureaucracy
+ 1235 33449  Reptilian      7   Technocracy
+ 1236 33451  Humanoid       9   Oligarchy
+ 1237 33453  Reptilian      9   Corporation
+ 1238 33459  Serpentile     9   Bureaucracy
+ 1239 33478  Humanoid       9   Bureaucracy
+ 1240 33481  Totally alien  8   Dictatorship
+ 1241 33496  Totally alien  8   Republic
+ 1242 33535  Humanoid       8   Theocracy
+ 1243 33627  Feline         9   Corporation
+ 1244 33742  Humanoid       8   Matriarchy
+ 1245 33900  Totally alien  9   Meritocracy
+ 1246 33929  Insectoid      1   Balkanization
+ 1247 33944  Porcine        5   Republic
+ 1248 33949  Crustacean     5   Republic
+ 1249 33957  Totally alien  6   Corporation
+ 1250 34000  Totally alien  9   Dictatorship
+ 1251 34011  Reptilian      5   Imperialism
+ 1252 34011  Humanoid       9   Technocracy
+ 1253 34064  Mineral        2   Tribalism
+ 1254 34088  Animal         5   Theocracy
+ 1255 34095  Canine         9   Republic
+ 1256 34099  Insectoid      9   Republic
+ 1257 34104  Totally alien  2   Monarchy
+ 1258 34167  Crustacean     8   Monarchy
+ 1259 34191  Humanoid       9   Corporation
+ 1260 34196  Crustacean     9   Theocracy
+ 1261 34213  Reptilian      6   Republic
+ 1262 34230  Animal         9   Theocracy
+ 1263 34246  Reptilian      9   Imperialism
+ 1264 34297  Humanoid       9   Balkanization
+ 1265 34317  Totally alien  5   Utopia
+ 1266 34335  Humanoid       8   Oligarchy
+ 1267 34335  Reptilian      5   Theocracy
+ 1268 34350  Totally alien  8   Dictatorship
+ 1269 34429  Totally alien  8   Republic
+ 1270 34475  Totally alien  8   Corporation
+ 1271 34504  Avian          8   Utopia
+ 1272 34563  Humanoid       8   Dictatorship
+ 1273 34653  Humanoid       9   Imperialism
+ 1274 34655  Totally alien  9   Balkanization
+ 1275 34683  Totally alien  9   Theocracy
+ 1276 34683  Totally alien  9   Oligarchy
+ 1277 34684  Reptilian      9   Corporation
+ 1278 34696  Reptilian      9   Technocracy
+ 1279 34709  Vegetal        5   Theocracy
+ 1280 34742  Reptilian      8   Aristocracy
+ 1281 34749  Mineral        8   Monarchy
+ 1282 34774  Crustacean     9   Dictatorship
+ 1283 34785  Serpentile     1   Community
+ 1284 34786  Humanoid       5   Republic
+ 1285 34810  Totally alien  8   Theocracy
+ 1286 34817  Porcine        9   Theocracy
+ 1287 34830  Gaseous        5   Corporation
+ 1288 34877  Animal         5   Balkanization
+ 1289 34972  Totally alien  8   Bureaucracy
+ 1290 35007  Totally alien  8   Theocracy
+ 1291 35028  Totally alien  9   Oligarchy
+ 1292 35060  Totally alien  8   Matriarchy
+ 1293 35077  Canine         9   Republic
+ 1294 35105  Centauroid     8   Republic
+ 1295 35171  Humanoid       8   Corporation
+ 1296 35178  Geometric      8   Imperialism
+ 1297 35191  Mineral        2   Monarchy
+ 1298 35224  Reptilian      9   Corporation
+ 1299 35263  Animal         8   Republic
+ 1300 35347  Humanoid       9   Imperialism
+ 1301 35353  Humanoid       1   Monarchy
+ 1302 35373  Humanoid       2   Monarchy
+ 1303 35404  Vegetal        8   Dictatorship
+ 1304 35416  Reptilian      9   Syndicate
+ 1305 35417  Feline         5   Corporation
+ 1306 35425  Mineral        1   Monarchy
+ 1307 35461  Totally alien  8   Bureaucracy
+ 1308 35463  Mineral        9   Corporation
+ 1309 35510  Reptilian      9   Imperialism
+ 1310 35556  Totally alien  8   Imperialism
+ 1311 35582  Totally alien  9   Corporation
+ 1312 35583  Totally alien  9   Monarchy
+ 1313 35603  Porcine        9   Dictatorship
+ 1314 35603  Insectoid      1   Balkanization
+ 1315 35620  Totally alien  2   Tribalism
+ 1316 35640  Porcine        2   Democracy
+ 1317 35667  Humanoid       9   Technocracy
+ 1318 35690  Totally alien  8   Republic
+ 1319 35700  Mineral        2   Community
+ 1320 35768  Crustacean     9   Bureaucracy
+ 1321 35776  Humanoid       8   Bureaucracy
+ 1322 35800  Reptilian      9   Gerontocracy
+ 1323 35814  Humanoid       5   Theocracy
+ 1324 35855  Totally alien  8   Imperialism
+ 1325 35889  Humanoid       5   Balkanization
+ 1326 35963  Totally alien  9   Imperialism
+ 1327 36022  Humanoid       9   Dictatorship
+ 1328 36027  Humanoid       2   Democracy
+ 1329 36037  Amoebic        9   Theocracy
+ 1330 36056  Rodent         1   Monarchy
+ 1331 36059  Reptilian      8   Republic
+ 1332 36173  Humanoid       5   Monarchy
+ 1333 36223  Humanoid       7   Technocracy
+ 1334 36264  Totally alien  9   Imperialism
+ 1335 36320  Totally alien  9   Balkanization
+ 1336 36358  Humanoid       9   Dictatorship
+ 1337 36407  Totally alien  8   Corporation
+ 1338 36480  Totally alien  2   Democracy
+ 1339 36575  Vegetal        5   Technocracy
+ 1340 36601  Feline         8   Monarchy
+ 1341 36605  Rodent         9   Republic
+ 1342 36612  Humanoid       2   Monarchy
+ 1343 36612  Totally alien  2   Tribalism
+ 1344 36622  Totally alien  8   Dictatorship
+ 1345 36634  Totally alien  9   Matriarchy
+ 1346 36699  Animal         1   Theocracy
+ 1347 36713  Mineral        2   Balkanization
+ 1348 36726  Serpentile     8   Monarchy
+ 1349 36737  Animal         9   Technocracy
+ 1350 36738  Totally alien  1   Theocracy
+ 1351 36815  Totally alien  9   Theocracy
+ 1352 36838  Reptilian      9   Imperialism
+ 1353 36864  Vegetal        1   Balkanization
+ 1354 36879  Crustacean     5   Meritocracy
+ 1355 36905  Totally alien  9   Bureaucracy
+ 1356 36924  Totally alien  8   Republic
+ 1357 36956  Reptilian      8   Theocracy
+ 1358 36979  Totally alien  9   Corporation
+ 1359 36994  Mineral        1   Community
+ 1360 36996  Animal         2   Theocracy
+ 1361 37046  Totally alien  2   Anarchy
+ 1362 37052  Totally alien  5   Balkanization
+ 1363 37055  Insectoid      5   Technocracy
+ 1364 37124  Humanoid       5   Theocracy
+ 1365 37192  Humanoid       8   Monarchy
+ 1366 37196  Totally alien  8   Monarchy
+ 1367 37221  Liquid         9   Corporation
+ 1368 37224  Humanoid       2   Tribalism
+ 1369 37224  Totally alien  2   Tribalism
+ 1370 37231  Porcine        8   Republic
+ 1371 37249  Totally alien  9   Technocracy
+ 1372 37316  Totally alien  9   Republic
+ 1373 37392  Totally alien  8   Imperialism
+ 1374 37402  Totally alien  9   Corporation
+ 1375 37442  Totally alien  9   Imperialism
+ 1376 37480  Totally alien  8   Bureaucracy
+ 1377 37490  Reptilian      2   Community
+ 1378 37525  Totally alien  9   Corporation
+ 1379 37595  Totally alien  8   Dictatorship
+ 1380 37616  Vegetal        1   Monarchy
+ 1381 37620  Reptilian      1   Tribalism
+ 1382 37637  Arachnid       6   Bureaucracy
+ 1383 37644  Humanoid       8   Theocracy
+ 1384 37691  Insectoid      5   Imperialism
+ 1385 37696  Totally alien  2   Theocracy
+ 1386 37739  Humanoid       9   Corporation
+ 1387 37744  Totally alien  9   Bureaucracy
+ 1388 37765  Totally alien  1   Democracy
+ 1389 37769  Totally alien  8   Oligarchy
+ 1390 37785  Totally alien  8   Dictatorship
+ 1391 37794  Humanoid       2   Anarchy
+ 1392 37818  Reptilian      9   Imperialism
+ 1393 37842  Insectoid      2   Theocracy
+ 1394 37882  Humanoid       8   Republic
+ 1395 37938  Totally alien  8   Theocracy
+ 1396 37962  Totally alien  5   Republic
+ 1397 38017  Totally alien  9   Monarchy
+ 1398 38049  Totally alien  9   Technocracy
+ 1399 38074  Totally alien  1   Democracy
+ 1400 38076  Totally alien  3   Tribalism
+ 1401 38109  Insectoid      8   Republic
+ 1402 38132  Reptilian      9   Imperialism
+ 1403 38143  Insectoid      2   Monarchy
+ 1404 38170  Totally alien  1   Anarchy
+ 1405 38225  Totally alien  1   Monarchy
+ 1406 38229  Totally alien  9   Imperialism
+ 1407 38230  Crustacean     2   Community
+ 1408 38251  Totally alien  9   Technocracy
+ 1409 38265  Vegetal        9   Bureaucracy
+ 1410 38306  Totally alien  8   Stochastic
+ 1411 38307  Mineral        2   Community
+ 1412 38376  Animal         9   Balkanization
+ 1413 38447  Humanoid       9   Balkanization
+ 1414 38499  Totally alien  5   Theocracy
+ 1415 38515  Totally alien  9   Imperialism
+ 1416 38533  Totally alien  8   Matriarchy
+ 1417 38550  Amphibian      8   Oligarchy
+ 1418 38569  Animal         9   Technocracy
+ 1419 38610  Totally alien  8   Technocracy
+ 1420 38666  Vegetal        8   Bureaucracy
+ 1421 38677  Porcine        9   Technocracy
+ 1422 38745  Totally alien  1   Anarchy
+ 1423 38796  Totally alien  8   Theocracy
+

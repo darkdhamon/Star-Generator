@@ -1,0 +1,90 @@
+   Colonies owned by Race [     0 ]
+   --------------------------------
+
+
+Colony: 33539
+world id  : 70
+system    : 22
+world     : Rock         
+type      : High population
+race      : 0
+allegiance: 0
+Population: 1000 millions
+starport  : Good
+law       : 6     stability :  4     crime     : 3
+gnp       : 3430
+power     : 724
+  Facilities: 
+    -Military Base
+    -Naval Base
+
+Colony: 50095
+world id  : 108
+system    : 33
+world     : Gas Giant    
+type      : Fluid
+race      : 0
+allegiance: 0
+Population: 900 millions
+starport  : Excellent
+law       : 4     stability :  7     crime     : 5
+gnp       : 4410
+power     : 931
+  Facilities: 
+    -Military Base
+    -Naval Base
+
+Moon base: 50096
+world id  : 416
+system    : 33
+world     : Desert       
+type      : Industrial
+race      : 0
+allegiance: 0
+Population: 40 millions
+starport  : Fair
+law       : 8     stability :  5     crime     : 8
+gnp       : 2730
+power     : 576
+  Facilities: 
+    -None
+
+Moon base: 50097
+world id  : 420
+system    : 33
+world     : Rock         
+type      : Industrial
+race      : 0
+allegiance: 0
+Population: 10 millions
+starport  : Fair
+law       : 10     stability :  5     crime     : 4
+gnp       : 1890
+power     : 399
+  Facilities: 
+    -None
+
+Moon base: 50098
+world id  : 421
+system    : 33
+world     : Failed Core  
+type      : Industrial
+race      : 0
+allegiance: 0
+Population: 10 millions
+starport  : Primitive
+law       : 9     stability :  2     crime     : 6
+gnp       : 1890
+power     : 399
+  Facilities: 
+    -Military Base
+
+
+
+Systems controlled: 2
+
+    Id     X     Y     Z  
+--------------------------
+
+    22     3    11    92    
+    33     4    16    95    

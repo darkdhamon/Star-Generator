@@ -1,0 +1,481 @@
+Sector       : Delcora Sector
+Coordinates  : 14.5/13.3/19.2
+System Id    : 11090 [ Shiretoko ]
+
+------------------------------------------------------------------------------
+
+Single system
+
+------------------------------------------------------------------------------
+Primary Star Characteristics
+    Luminosity    : 1.050
+    Star Mass     : 1.040
+    Spectral class: G0 V
+    Age           : 1.7 billions years
+------------------------------------------------------------------------------
+
+Planets present at:
+ 1   0.9 A.U.  Desert         0.55 gees    41 °C
+ 2   1.2 A.U.  Terran         1.05 gees    10 °C  Int. Lifeforms
+ 3   1.7 A.U.  Gas Giant      3.27 gees   -38 °C
+ 4   2.9 A.U.  Ice Ball       0.15 gees  -111 °C
+ 5   4.4 A.U.  Gas Giant      2.08 gees  -127 °C
+ 6   8.8 A.U.  Gas Giant      1.20 gees  -169 °C
+
+
+* Planet  1 [ Shiretoko 1 ] (Id: 38502)
+Orbit radius        : 0.9 A.U.
+Type                : Desert       
+Density             : 1.0  Earth density
+Diameter            : 6949 km
+Gravity             : 0.55 Earth gees
+Mass                : 0.162  Earth masses
+Escape velocity     : 6.09 km/s
+Atmosphere          : Very thin
+  -Pressure         : 0.026 atm
+  -Oxygen           : 0.000 atm
+  -Composition      : Carbon Dioxyde
+  -Molecule limit   : 22
+Mineral ressources  :
+  -Metal ore        : 20
+  -Radioactive ore  : 1
+  -Precious metal   : 1
+  -Raw crystals     : 1
+  -Precious gems    : 1
+Water               : Rare Ice
+  %Water            : 0
+  %Ice              : 0
+  %Clouds           : 0
+  Albedo            : 0.09
+  Boiling Point     : 20 °C
+Orbital  period     : 306 days
+Rotation period     : 23 hours
+Orbital inclination : 2 °
+Eccentricity        : 0.009
+Axial tilt          : 13 °
+Magnetic field      : 0.01 gauss
+Temperature:
+  -Average Temperature      : 41 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +8 °C
+  -Maximum decrease         : -9 °C
+  -Maximum day increase     : +10 °C
+  -Maximum night decrease   : -92 °C
+  -Equator increase         : +6 °C
+  -Polar decrease           : -22 °C
+Satellites          : 3
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+     4611         34     Rock            0.18   Vacuum      1/1/1/1/1     26
+       NA          6     Ring            0.00   Vacuum      1/1/1/1/1      7
+      577        243     Chunk           0.03   Vacuum      1/1/1/1/1     31
+Unusual Characteristics:
+  -None
+
+
+
+* Planet  2 [ Shiretoko 2 ] (Id: 38503)
+Orbit radius        : 1.2 A.U.
+Type                : Terran       
+Density             : 1.0  Earth density
+Diameter            : 13357 km
+Gravity             : 1.05 Earth gees
+Mass                : 1.150  Earth masses
+Escape velocity     : 11.70 km/s
+Atmosphere          : Standard 
+  -Pressure         : 1.323 atm
+  -Oxygen           : 0.210 atm
+  -Composition      : Nitrogen/Oxygen
+  -Molecule limit   : 5
+Mineral ressources  :
+  -Metal ore        : 15
+  -Radioactive ore  : 12
+  -Precious metal   : 7
+  -Raw crystals     : 13
+  -Precious gems    : 10
+Water               : Oceans
+  %Water            : 74
+  %Ice              : 3
+  %Clouds           : 37
+  Albedo            : 0.26
+  Boiling Point     : 107 °C
+Orbital  period     : 470 days
+Rotation period     : 15 hours
+Orbital inclination : 2 °
+Eccentricity        : 0.005
+Axial tilt          : 6 °
+Magnetic field      : 0.64 gauss
+Temperature:
+  -Average Temperature      : 10 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +4 °C
+  -Maximum decrease         : -4 °C
+  -Maximum day increase     : +3 °C
+  -Maximum night decrease   : -7 °C
+  -Equator increase         : +6 °C
+  -Polar decrease           : -25 °C
+Satellites          : 0
+Unusual Characteristics:
+  -Int. Lifeforms
+
+
+------------------------------------------------
+Alien sheet:  
+
+Type                 : Land-dwelling
+Appearance           : Insectoid    
+Gravity preferences  : 0.8-1.3 g
+Temperature pref.    : 0 to 20 °C
+Atmosphere breathed  : Oxygen
+Body biology         : Carbon
+Body cover           : Hard-shelled
+Body color           : Yellow
+Hair                 : No hair
+Eyes                 : Bulging Multi faceted 
+Eyes color           : Blue
+Body characteristics : Nippers
+Diet                 : Omnivore
+Sexual reproduction  : Two sexes
+Reproduction method  : Egg-laying
+Limbs pair n° 1 : Arms
+Limbs pair n° 2 : Legs
+Limbs pair n° 3 : Arms
+Mass :   91 kg
+Size :  205 cm
+
+Attributes:
+  Militancy       : 3
+  Determination   : 19
+  Racial tolerance: 18
+  Progressivness  : 17
+  Loyalty         : 19
+  Social cohesion : 4
+  Art             : 13
+  Individualism   : 7
+  Psi power       : Poor
+  Body            : 10
+  Mind            : 9
+  Speed           : 13
+  Lifespan        : 920 years
+  Tech level      : 9
+  Spatial Age     : 34 centuries
+
+Government type   : Technocracy
+Religion          : Deism
+Devotion          : High
+
+Special abilities:
+  -Poor hearing
+  -Cold blooded biology
+  -High fecundity
+  -Cybernetic enhancements
+  -Toughness
+  -High gravity sensitivity
+
+
+ Gurps conversion
+ ****************
+
+ST : +0 (0 points)
+DX : +4 (45 points)
+IQ : -1 (-10 points)
+HT : +1 (10 points)
+
+Advantages:
+  -Metabolism control (lvl 2) (10 points)
+  -High fecundity (5 points)
+  -Cybernetic enhancements (15 points)
+  -Extra Hit Points +1 (8 points)
+  -Extended lifespan (25 points)
+  -Strong will (4 points)
+  -Damage resistance +2 (8 points)
+  -Cutting Strikers x2 (20 points)
+  -High Technology +1TL (20 points)
+  -Extra arms (60 points)
+Disadvantages:
+  -Poor hearing (-10 points)
+  -High gravity sensitivity (-10 points)
+  -Pacifism (-15 points)
+  -No fine manipulators (-30 points)
+  -Fanatic (-15 points)
+  -Sense of duty (-10 points)
+
+It costs 130 points to play this race
+------------------------------------------------
+
+Colony:
+-------
+  Type      : Capital
+  Race      :  [ 440 ]
+  Allegiance:  [ 440 ]
+  Population: 10 thousands
+  Pop. comp : 94% natives
+  Starport  : Good
+  Law       : Moderate  [ 4 ]
+  Stability : Very high [ 9 ]
+  Crime     : Low       [ 3 ]
+  GWP       : 0 MCr
+  Power     : 0
+  Facilities: 
+    -Space habitats
+
+  Export    : Scientific datas
+  Import    : Agroproducts
+
+------------------------------------------------
+
+* Planet  3 [ Shiretoko 3 ] (Id: 38504)
+Orbit radius        : 1.7 A.U.
+Type                : Gas Giant    
+Density             : 0.5  Earth density
+Diameter            : 83237 km
+Gravity             : 3.27 Earth gees
+Mass                : 139.126  Earth masses
+Escape velocity     : 51.55 km/s
+Atmosphere          : Massive  
+  -Pressure         : Very High
+  -Oxygen           : 0.000 atm
+  -Composition      : Hydrogen
+  -Molecule limit   : 0
+Water               : Crystals
+  %Water            : 0
+  %Ice              : 0
+  %Clouds           : 100
+  Albedo            : 0.54
+  Boiling Point     : 476 °C
+Orbital  period     : 793 days
+Rotation period     : 13 hours
+Orbital inclination : 1 °
+Eccentricity        : 0.005
+Axial tilt          : 22 °
+Magnetic field      : 7.36 gauss
+Temperature:
+  -Average Temperature      : -38 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +13 °C
+  -Maximum decrease         : -15 °C
+  -Maximum day increase     : +1 °C
+  -Maximum night decrease   : -1 °C
+Satellites          : 3
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+       33       1664     Chunk           0.00   Vacuum      1/1/1/1/1    -52
+     7874        499     Failed Core     0.31   Very thin   1/1/1/1/1    -91
+       NA        166     Ring            0.00   Vacuum      3/1/1/1/1    -68
+Unusual Characteristics:
+  -Violent Storms
+  -Strong Magnetic Field
+  -Cloud Cover
+  -Insidious Atmosphere
+  -High population
+
+
+Colony:
+-------
+  Type      : Fluid
+  Race      :  [ 440 ]
+  Allegiance:  [ 440 ]
+  Age       : 26 centuries
+  Population: 2000 millions
+  Pop. comp : 99% natives
+  Starport  : Good
+  Law       : Low       [ 3 ]
+  Stability : High      [ 7 ]
+  Crime     : No crime  [ 1 ]
+  GWP       : 12800 MCr
+  Power     : 1536
+  Facilities: 
+    -None
+
+  Export    : Compounds
+  Import    : Hi-Tech goods
+
+------------------------------------------------
+
+* Planet  4 [ Shiretoko 4 ] (Id: 38505)
+Orbit radius        : 2.9 A.U.
+Type                : Ice Ball     
+Density             : 0.3  Earth density
+Diameter            : 6445 km
+Gravity             : 0.15 Earth gees
+Mass                : 0.039  Earth masses
+Escape velocity     : 3.09 km/s
+Atmosphere          : Vacuum   
+  -Pressure         : 0.000 atm
+  -Oxygen           : 0.000 atm
+  -Composition      : None
+  -Molecule limit   : 121
+Mineral ressources  :
+  -Metal ore        : 1
+  -Radioactive ore  : 1
+  -Precious metal   : 1
+  -Raw crystals     : 1
+  -Precious gems    : 1
+Water               : Ice 
+  %Water            : 0
+  %Ice              : 100
+  %Clouds           : 0
+  Albedo            : 0.21
+  Boiling Point     : -273 °C
+Orbital  period     : 1768 days
+Rotation period     : 33 hours
+Orbital inclination : 2 °
+Eccentricity        : 0.008
+Axial tilt          : 31 °
+Magnetic field      : 0.00 gauss
+Temperature:
+  -Average Temperature      : -111 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +19 °C
+  -Maximum decrease         : -21 °C
+  -Maximum day increase     : +9 °C
+  -Maximum night decrease   : -129 °C
+  -Equator increase         : +9 °C
+  -Polar decrease           : -31 °C
+Satellites          : 1
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+     3348        966     Ice Ball        0.13   Vacuum      1/1/1/1/1   -123
+Unusual Characteristics:
+  -None
+
+
+
+* Planet  5 [ Shiretoko 5 ] (Id: 38506)
+Orbit radius        : 4.4 A.U.
+Type                : Gas Giant    
+Density             : 0.3  Earth density
+Diameter            : 88517 km
+Gravity             : 2.08 Earth gees
+Mass                : 100.390  Earth masses
+Escape velocity     : 42.46 km/s
+Atmosphere          : Massive  
+  -Pressure         : Very High
+  -Oxygen           : 0.000 atm
+  -Composition      : Methane/Ammonia/Hydrogen
+Water               : Crystals
+  %Water            : 0
+  %Ice              : 0
+  %Clouds           : 100
+  Albedo            : 0.57
+  Boiling Point     : 476 °C
+Orbital  period     : 3303 days
+Rotation period     : 12 hours
+Orbital inclination : 1 °
+Eccentricity        : 0.015
+Axial tilt          : 16 °
+Magnetic field      : 3.45 gauss
+Temperature:
+  -Average Temperature      : -127 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +10 °C
+  -Maximum decrease         : -11 °C
+  -Maximum day increase     : +0 °C
+  -Maximum night decrease   : -1 °C
+Satellites          : 8
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+       NA         88     Ring            0.00   Vacuum      1/1/1/1/1   -146
+     9625       6196     Failed Core     0.15   Very thin   1/1/1/1/1   -135
+    13763      10622     Desert          1.30   Dense       74/40/13/23/14  -114
+     7322       2212     Failed Core     0.34   Very thin   1/1/1/1/1   -136
+     4333       1770     Ice Ball        0.10   Vacuum      1/1/1/1/1   -147
+     4964        354     Ice Ball        0.04   Vacuum      1/1/1/1/1   -153
+       NA        265     Ring            0.00   Vacuum      1/1/1/1/1   -146
+     6057       9736     Ice Ball        0.05   Vacuum      1/1/1/1/1   -153   Industrial
+Unusual Characteristics:
+  -Cloud Cover
+  -Insidious Atmosphere
+
+
+Colony:
+-------
+  Type      : Fluid
+  Race      :  [ 440 ]
+  Allegiance:  [ 440 ]
+  Age       : 8 centuries
+  Population: 5 millions
+  Pop. comp : 99% natives
+  Starport  : Good
+  Law       : Low       [ 3 ]
+  Stability : Moderate  [ 6 ]
+  Crime     : Moderate  [ 5 ]
+  GWP       : 630 MCr
+  Power     : 89
+  Facilities: 
+    -None
+
+  Export    : Compounds
+  Import    : Hi-Tech goods
+
+------------------------------------------------
+
+* Planet  6 [ Shiretoko 6 ] (Id: 38507)
+Orbit radius        : 8.8 A.U.
+Type                : Gas Giant    
+Density             : 0.3  Earth density
+Diameter            : 50788 km
+Gravity             : 1.20 Earth gees
+Mass                : 18.962  Earth masses
+Escape velocity     : 24.36 km/s
+Atmosphere          : Massive  
+  -Pressure         : Very High
+  -Oxygen           : 0.000 atm
+  -Composition      : Methane/Ammonia/Hydrogen
+Water               : Crystals
+  %Water            : 0
+  %Ice              : 0
+  %Clouds           : 100
+  Albedo            : 0.41
+  Boiling Point     : 476 °C
+Orbital  period     : 9343 days
+Rotation period     : 13 hours
+Orbital inclination : 3 °
+Eccentricity        : 0.000
+Axial tilt          : 35 °
+Magnetic field      : 0.60 gauss
+Temperature:
+  -Average Temperature      : -169 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +21 °C
+  -Maximum decrease         : -23 °C
+  -Maximum day increase     : +0 °C
+  -Maximum night decrease   : -1 °C
+Satellites          : 7
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+     8906       4570     Failed Core     0.21   Very thin   1/1/1/1/1   -175
+      857        355     Chunk           0.03   Vacuum      1/1/1/1/1   -176
+    13979       7618     Desert          0.99   Standard    15/6/5/27/10  -166
+     1566       6094     Ice Ball        0.06   Vacuum      1/1/1/1/1   -188   Industrial
+       NA        152     Ring            0.00   Vacuum      1/1/1/1/1   -183
+     3958       5078     Ice Ball        0.12   Vacuum      1/1/1/1/1   -194
+    13313       6094     Failed Core     0.52   Dense       1/1/1/1/1   -162   Industrial
+Unusual Characteristics:
+  -Cloud Cover
+  -Insidious Atmosphere
+
+
+Colony:
+-------
+  Type      : Fluid
+  Race      :  [ 440 ]
+  Allegiance:  [ 440 ]
+  Age       : 15 centuries
+  Population: 100 millions
+  Pop. comp : 95% natives
+  Starport  : Excellent
+  Law       : High      [ 8 ]
+  Stability : Low       [ 3 ]
+  Crime     : Low       [ 2 ]
+  GWP       : 5040 MCr
+  Power     : 718
+  Facilities: 
+    -None
+
+  Export    : Compounds
+  Import    : Weapons
+
+------------------------------------------------
+
+

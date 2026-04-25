@@ -1,0 +1,287 @@
+Sector       : Delcora Sector
+Coordinates  : 20.7/10.7/32.0
+System Id    : 16431 [ Brazoria ]
+
+------------------------------------------------------------------------------
+
+Trinary system
+    Companion star orbit radii: 2.2 A.U
+    Companion star orbit radii: 24.5 A.U
+
+------------------------------------------------------------------------------
+Primary Star Characteristics
+    Luminosity    : 0.036
+    Star Mass     : 0.453
+    Spectral class: M1 V
+    Age           : 3.1 billions years
+------------------------------------------------------------------------------
+
+Planets present at:
+ 1   0.2 A.U.  Rock           0.39 gees    31 °C
+ 2   0.4 A.U.  Gas Giant      2.58 gees   -42 °C
+
+
+* Planet  1 [ Brazoria 1 ] (Id: 56784)
+Orbit radius        : 0.2 A.U.
+Type                : Rock         
+Density             : 1.0  Earth density
+Diameter            : 4990 km
+Gravity             : 0.39 Earth gees
+Mass                : 0.060  Earth masses
+Escape velocity     : 4.37 km/s
+Atmosphere          : Vacuum   
+  -Pressure         : 0.000 atm
+  -Oxygen           : 0.000 atm
+  -Composition      : None
+  -Molecule limit   : 121
+Mineral ressources  :
+  -Metal ore        : 1
+  -Radioactive ore  : 1
+  -Precious metal   : 1
+  -Raw crystals     : 1
+  -Precious gems    : 1
+Water               : Rare Ice
+  %Water            : 0
+  %Ice              : 0
+  %Clouds           : 0
+  Albedo            : 0.07
+  Boiling Point     : -273 °C
+Orbital  period     : 49 days
+Rotation period     : 1176 hours
+Orbital inclination : 1 °
+Eccentricity        : 0.000
+Axial tilt          : 43 °
+Magnetic field      : 0.00 gauss
+Temperature:
+  -Average Temperature      : 31 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +26 °C
+  -Maximum decrease         : -29 °C
+  -Maximum day increase     : +3 °C
+  -Maximum night decrease   : -243 °C
+  -Equator increase         : +10 °C
+  -Polar decrease           : -35 °C
+Satellites          : 1
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+     3619        124     Rock            0.34   Vacuum      1/1/1/1/1     30
+Unusual Characteristics:
+  -Tidal Lock
+
+
+Colony:
+-------
+  Type      : High population
+  Race      : Shiretoko [ 440 ]
+  Allegiance: Shiretoko [ 440 ]
+  Age       : 17 centuries
+  Population: 300 millions
+  Pop. comp : 98% natives
+  Starport  : Good
+  Law       : High      [ 8 ]
+  Stability : High      [ 7 ]
+  Crime     : Moderate  [ 4 ]
+  GWP       : 9450 MCr
+  Power     : 1346
+  Facilities: 
+    -None
+
+  Export    : Software
+  Import    : Processed compounds
+
+------------------------------------------------
+
+* Planet  2 [ Brazoria 2 ] (Id: 56785)
+Orbit radius        : 0.4 A.U.
+Type                : Gas Giant    
+Density             : 0.4  Earth density
+Diameter            : 82230 km
+Gravity             : 2.58 Earth gees
+Mass                : 107.310  Earth masses
+Escape velocity     : 45.55 km/s
+Atmosphere          : Massive  
+  -Pressure         : Very High
+  -Oxygen           : 0.000 atm
+  -Composition      : Methane/Ammonia/Hydrogen
+Water               : Crystals
+  %Water            : 0
+  %Ice              : 0
+  %Clouds           : 100
+  Albedo            : 0.56
+  Boiling Point     : 476 °C
+Orbital  period     : 137 days
+Rotation period     : 50 hours
+Orbital inclination : 1 °
+Eccentricity        : 0.005
+Axial tilt          : 78 °
+Magnetic field      : 1.18 gauss
+Temperature:
+  -Average Temperature      : -42 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +47 °C
+  -Maximum decrease         : -52 °C
+  -Maximum day increase     : +0 °C
+  -Maximum night decrease   : -5 °C
+Satellites          : 4
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+    10319        822     Ice Ball        0.16   Vacuum      1/1/1/1/1   -124
+       NA        164     Ring            0.00   Vacuum      1/1/1/1/1    -72
+      378        328     Chunk           0.00   Vacuum      9/1/1/1/1    -57
+     1978       7400     Ice Ball        0.02   Vacuum      1/1/1/1/1   -116
+Unusual Characteristics:
+  -Cloud Cover
+  -Extreme Axial Tilt
+  -Insidious Atmosphere
+  -Climatic Vortex
+
+
+
+
+------------------------------------------------------------------------------
+Companion Star Characteristics
+    Luminosity    : 0.021
+    Star Mass     : 0.345
+    Spectral class: M5 V
+    Age           : 3.1 billions years
+------------------------------------------------------------------------------
+
+Planets present at:
+ 1   0.2 A.U.  Rock           0.27 gees    22 °C
+
+
+* Planet  1 [ Brazoria B 1 ] (Id: 56786)
+Orbit radius        : 0.2 A.U.
+Type                : Rock         
+Density             : 0.8  Earth density
+Diameter            : 4260 km
+Gravity             : 0.27 Earth gees
+Mass                : 0.030  Earth masses
+Escape velocity     : 3.34 km/s
+Atmosphere          : Vacuum   
+  -Pressure         : 0.000 atm
+  -Oxygen           : 0.000 atm
+  -Composition      : None
+  -Molecule limit   : 121
+Mineral ressources  :
+  -Metal ore        : 1
+  -Radioactive ore  : 1
+  -Precious metal   : 1
+  -Raw crystals     : 1
+  -Precious gems    : 1
+Water               : Rare Ice
+  %Water            : 0
+  %Ice              : 1
+  %Clouds           : 0
+  Albedo            : 0.09
+  Boiling Point     : -273 °C
+Orbital  period     : 56 days
+Rotation period     : 156 hours
+Orbital inclination : 3 °
+Eccentricity        : 0.015
+Axial tilt          : 24 °
+Magnetic field      : 0.00 gauss
+Temperature:
+  -Average Temperature      : 22 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +14 °C
+  -Maximum decrease         : -16 °C
+  -Maximum day increase     : +3 °C
+  -Maximum night decrease   : -236 °C
+  -Equator increase         : +7 °C
+  -Polar decrease           : -25 °C
+Satellites          : 3
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+      561        511     Chunk           0.02   Vacuum      1/1/1/1/1     23
+     3004        340     Rock            0.26   Vacuum      1/1/1/1/1     23
+      518         17     Chunk           0.02   Vacuum      1/1/1/1/1     26
+Unusual Characteristics:
+  -High population
+
+
+Colony:
+-------
+  Type      : High population
+  Race      : Shiretoko [ 440 ]
+  Allegiance: Shiretoko [ 440 ]
+  Age       : 29 centuries
+  Population: 3000 millions
+  Pop. comp : 97% natives
+  Starport  : Excellent
+  Law       : Moderate  [ 4 ]
+  Stability : Moderate  [ 6 ]
+  Crime     : Moderate  [ 6 ]
+  GWP       : 14000 MCr
+  Power     : 1364
+  Facilities: 
+    -None
+
+  Export    : Artforms
+  Import    : Agroproducts
+
+------------------------------------------------
+
+
+------------------------------------------------------------------------------
+Companion Star Characteristics
+    Luminosity    : 0.021
+    Star Mass     : 0.345
+    Spectral class: M5 V
+    Age           : 3.1 billions years
+------------------------------------------------------------------------------
+
+Planets present at:
+ 1   0.6 A.U.  Desert         0.52 gees  -116 °C
+
+
+* Planet  1 [ Brazoria C 1 ] (Id: 56787)
+Orbit radius        : 0.6 A.U.
+Type                : Desert       
+Density             : 1.2  Earth density
+Diameter            : 5558 km
+Gravity             : 0.52 Earth gees
+Mass                : 0.099  Earth masses
+Escape velocity     : 5.33 km/s
+Atmosphere          : Very thin
+  -Pressure         : 0.010 atm
+  -Oxygen           : 0.000 atm
+  -Composition      : Nitrogen
+  -Molecule limit   : 16
+Mineral ressources  :
+  -Metal ore        : 7
+  -Radioactive ore  : 5
+  -Precious metal   : 1
+  -Raw crystals     : 1
+  -Precious gems    : 1
+Water               : Ice Sheets
+  %Water            : 0
+  %Ice              : 15
+  %Clouds           : 0
+  Albedo            : 0.18
+  Boiling Point     : 5 °C
+Orbital  period     : 289 days
+Rotation period     : 83 hours
+Orbital inclination : 2 °
+Eccentricity        : 0.000
+Axial tilt          : 37 °
+Magnetic field      : 0.00 gauss
+Temperature:
+  -Average Temperature      : -116 °C
+  -Effects of eccentricity  : +/-0 °C
+  -Maximum increase         : +22 °C
+  -Maximum decrease         : -25 °C
+  -Maximum day increase     : +1 °C
+  -Maximum night decrease   : -78 °C
+  -Equator increase         : +9 °C
+  -Polar decrease           : -33 °C
+Satellites          : 1
+   Diameter    Orbit     Type          Gravity  Atmos       Mine        Temp   Colony
+      Km      Kmx1000                     xG    Type                     °C
+      220         50     Chunk           0.01   Vacuum      1/1/1/1/1   -119
+Unusual Characteristics:
+  -None
+
+
+
+
